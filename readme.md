@@ -3,6 +3,9 @@
 ### Descripción
 Aplicación para reserver videojuegos de un catálogo.
 
+### Autor
+Agustín Fabritzio Priarone Giordano
+
 ### Versión
 v1.0.0
 
@@ -11,9 +14,6 @@ v1.0.0
 * JavaFX 21
 * Maven
 * IntelliJ IDEA
-
-### Autor
-Agustín Fabritzio Priarone Giordano
 
 ### Fecha
 9 de junio de 2026
